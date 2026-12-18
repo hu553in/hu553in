@@ -1,14 +1,14 @@
 # Ruslan Khasanshin
 
-**Senior Software Engineer · Backend & Full-Stack**
+I’m a backend-heavy engineer. I talk to users while we figure out what to build. After launch, I
+stick around to fix what gets in their way.
 
-I build Go and Java/Kotlin backends and full-stack products with TypeScript and React. My work
-includes APIs, integrations, data synchronization, observability, and developer tooling.
+My wife and I are building [voomy](https://voomy.tv/product), a bilingual creator platform. I’m the
+only engineer. We haven’t launched yet.
 
-Currently building [voomy](https://voomy.tv/product), a pre-launch creator platform.
-
-[Website](https://hu553in.dev) · [Resume](https://hu553in.dev/resume.pdf) ·
-[LinkedIn](https://www.linkedin.com/in/ruslan-khasanshin) · [Email](mailto:r.m.khasanshin@gmail.com)
+[Website](https://hu553in.dev) · [Résumé](https://hu553in.dev/resume.pdf) ·
+[LinkedIn](https://www.linkedin.com/in/ruslan-khasanshin) · [Telegram](https://t.me/rkhasanshin) ·
+[Email](mailto:r.m.khasanshin@gmail.com)
 
 <div align="center">
   <picture>
@@ -21,7 +21,7 @@ Currently building [voomy](https://voomy.tv/product), a pre-launch creator platf
       srcset="https://raw.githubusercontent.com/hu553in/hu553in/ascii-profile-card-output/light_mode.svg"
     />
     <img
-      alt="ASCII profile card"
+      alt="ASCII profile card for Ruslan Khasanshin with skills and GitHub stats"
       src="https://raw.githubusercontent.com/hu553in/hu553in/ascii-profile-card-output/light_mode.svg"
     />
   </picture>
@@ -38,7 +38,7 @@ Currently building [voomy](https://voomy.tv/product), a pre-launch creator platf
       srcset="https://raw.githubusercontent.com/hu553in/hu553in/snake-output/github-contribution-grid-snake.svg"
     />
     <img
-      alt="github-contribution-grid-snake"
+      alt=""
       src="https://raw.githubusercontent.com/hu553in/hu553in/snake-output/github-contribution-grid-snake.svg"
     />
   </picture>

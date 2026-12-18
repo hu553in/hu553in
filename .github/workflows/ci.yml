@@ -51,6 +51,8 @@ jobs:
           config: |
             login: hu553in
             uptimeStart: 2017-09-01
+            layout:
+              ruleWidth: 73
             card:
               lowercase: true
               lines:
@@ -67,16 +69,17 @@ jobs:
                 - type: kv
                   key: backend
                   value: |-
-                    go, java/kotlin, spring, node/bun, python/django,
-                    grpc/protobuf
-                - { type: kv, key: frontend, value: "typescript, react, next.js" }
-                - { type: kv, key: data & messaging, value: "postgres/postgis, redis, clickhouse, kafka, rabbitmq" }
+                    go, java/kotlin, spring, python, django,
+                    node.js, grpc/protobuf, openapi
+                - { type: kv, key: frontend, value: "typescript, react, next.js, tailwind css" }
+                - { type: kv, key: databases, value: "postgresql, postgis, redis, clickhouse, elasticsearch" }
+                - { type: kv, key: messaging, value: "kafka, rabbitmq" }
                 - type: kv
-                  key: platform
+                  key: infra
                   value: |-
-                    aws, gcp, azure, docker, k8s,
-                    opentelemetry, prometheus, grafana
-                - { type: kv, key: delivery, value: "gitlab ci, github actions, ansible" }
+                    docker, kubernetes, opentelemetry, prometheus,
+                    grafana, ansible, cloudflare, aws, gcp, azure
+                - { type: kv, key: ci & testing, value: "gitlab ci, github actions, testcontainers, playwright" }
                 - { type: blank }
                 - { type: section, title: "contact" }
                 - { type: kv, key: site, value: "hu553in.dev" }
