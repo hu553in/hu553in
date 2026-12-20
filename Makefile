@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := check
 
-ACTIONLINT := bunx --minimum-release-age 259200 github-actionlint
+SHELL := /bin/bash -euo pipefail
 
 .PHONY: lint
 lint:
@@ -10,16 +10,17 @@ lint:
 lint-fix:
 	bun fmt
 
-.PHONY: check-hooks
-check-hooks:
-	bunx --minimum-release-age 259200 lefthook validate
+.PHONY: check-static
+check-static: lint
+	lefthook validate
+	actionlint
 
-.PHONY: check-workflows
-check-workflows:
-	$(ACTIONLINT)
+.PHONY: check-static-fix
+check-static-fix: lint-fix
+	$(MAKE) check-static
 
 .PHONY: check
-check: lint check-hooks check-workflows
+check: check-static
 
 .PHONY: check-fix
 check-fix: lint-fix

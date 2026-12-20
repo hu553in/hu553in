@@ -1,18 +1,18 @@
 # Development
 
-Make and Bun are required. After cloning, install the Git hooks.
+Requires Make, Bun, `lefthook`, `actionlint`, and `cog`. After cloning, install the Git hooks.
 
 ```bash
-bunx lefthook install
+lefthook install
 ```
 
-Run `make check` to validate formatting, the hook configuration, and GitHub Actions workflows. Use
-`make lint-fix` to apply formatting fixes or `make check-fix` to format and rerun the full gate.
+Run `make check` to run all local checks, or `make check-fix` to format files and rerun them.
 
 ## Generated profile assets
 
 The CI workflow generates assets after checks pass on pushes to `main`, the daily schedule, and
-manual runs. Pull requests only run checks. Local `make check` does not generate or publish assets.
+manual runs on `main`. Pull requests only run checks. Local `make check` does not generate or
+publish assets.
 
 - The contribution animation is published to `snake-output` using `GITHUB_TOKEN`.
 - The ASCII card is published to `ascii-profile-card-output` using the `ASCII_PROFILE_CARD_PAT`
