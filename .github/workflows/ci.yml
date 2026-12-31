@@ -43,13 +43,17 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - id: branch
+        uses: hu553in/repo-ops/.github/actions/branch-head@main
       - uses: crazy-max/ghaction-github-pages@v5
+        if: steps.branch.outputs.sha == github.sha
         env:
           GITHUB_TOKEN: ${{ github.token }}
         with:
           target_branch: snake-output
           build_dir: dist
       - uses: hu553in/ascii-profile-card@v1
+        if: steps.branch.outputs.sha == github.sha
         with:
           token: ${{ secrets.ASCII_PROFILE_CARD_PAT }}
           branch: ascii-profile-card-output

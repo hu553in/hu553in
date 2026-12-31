@@ -1,6 +1,7 @@
 # Development
 
-Requires Make, Bun, `lefthook`, `actionlint`, and `cog`. After cloning, install the Git hooks.
+Requires Make, Bun, `lefthook`, `actionlint`, `shellcheck`, and `cog`. After cloning, install the
+Git hooks.
 
 ```bash
 lefthook install
