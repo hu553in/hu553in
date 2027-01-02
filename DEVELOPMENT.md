@@ -1,22 +1,20 @@
 # Development
 
-Requires Make, Bun, `lefthook`, `actionlint`, `shellcheck`, and `cog`. After cloning, install the
-Git hooks.
+Requires Make, Bun, `lefthook`, `actionlint`, and `shellcheck`.
 
 ```bash
-lefthook install
+make check
 ```
 
-Run `make check` to run all local checks, or `make check-fix` to format files and rerun them.
+Run `make check-fix` to format files and rerun checks. For optional Git hooks, install Cocogitto
+(`cog`) and run `lefthook install`.
 
 ## Generated profile assets
 
-The CI workflow generates assets after checks pass on pushes to `main`, the daily schedule, and
-manual runs on `main`. Pull requests only run checks. Local `make check` does not generate or
-publish assets.
+CI generates assets after checks pass on pushes to `main`, the daily schedule, and manual runs on
+`main`. Pull requests only run checks. Local `make check` does not generate or publish assets. Both
+publish steps verify that the commit is still the head of `main`.
 
-- The contribution animation is published to `snake-output` using `GITHUB_TOKEN`.
-- The ASCII card is published to `ascii-profile-card-output` using the `ASCII_PROFILE_CARD_PAT`
-  repository secret. Its content and action inputs live in `.github/workflows/ci.yml`.
-
-The image URLs in `README.md` must match those output branches and filenames.
+- The contribution animation publishes to `snake-output` using `GITHUB_TOKEN`.
+- The ASCII card publishes to `ascii-profile-card-output` using `ASCII_PROFILE_CARD_PAT` (inputs
+  live in `.github/workflows/ci.yml`).

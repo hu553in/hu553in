@@ -9,5 +9,5 @@ commit-msg:
 
 pre-commit:
   jobs:
-    - run: make check-static-fix
+    - run: make check-fix
       stage_fixed: true
